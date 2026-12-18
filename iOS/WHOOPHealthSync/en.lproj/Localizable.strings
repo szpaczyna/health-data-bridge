@@ -239,8 +239,6 @@
 "HR chunk: written=%lld, skipped=%lld, removed=%lld, checkpoint=%@." = "HR chunk: written=%lld, skipped=%lld, removed=%lld, checkpoint=%@.";
 "HR resolution %llds rejected; retrying with %llds." = "HR resolution %llds rejected; retrying with %llds.";
 "Another HealthDataBridge sync is still running. Try again when it finishes." = "Another HealthDataBridge sync is still running. Try again when it finishes.";
-"Sync completed." = "Sync completed.";
-"Sync completed with issues." = "Sync completed with issues.";
 "Sync completed" = "Sync completed";
 "Sync completed with issues" = "Sync completed with issues";
 "stages=%lld, sleep: %@, HR=%lld, HR: %@, HRV=%lld, skipped HRV=%lld, HRV: %@, issues=%lld" = "stages=%lld, sleep: %@, HR=%lld, HR: %@, HRV=%lld, skipped HRV=%lld, HRV: %@, issues=%lld";

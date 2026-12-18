@@ -10,15 +10,10 @@ struct SynchronizeWhoopIntent: AppIntent {
     static let openAppWhenRun = false
 
     @MainActor
-    func perform() async throws -> some IntentResult & ProvidesDialog & ReturnsValue<String> {
+    func perform() async throws -> some IntentResult & ReturnsValue<String> {
         do {
             let summary = try await LiveSyncRuntime.shared.synchronizeFromAutomation()
-            let result = Self.resultText(summary)
-
-            let dialog = summary.errors.isEmpty
-                ? AppLocalization.string("Sync completed.")
-                : AppLocalization.string("Sync completed with issues.")
-            return .result(value: result, dialog: IntentDialog(stringLiteral: dialog))
+            return .result(value: Self.resultText(summary))
         } catch {
             throw ShortcutSyncError.failed(Self.message(error))
         }
