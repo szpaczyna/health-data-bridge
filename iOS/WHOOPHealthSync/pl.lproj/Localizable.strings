@@ -239,8 +239,6 @@
 "HR chunk: written=%lld, skipped=%lld, removed=%lld, checkpoint=%@." = "Chunk HR: zapisane=%lld, pominięte=%lld, usunięte=%lld, checkpoint=%@.";
 "HR resolution %llds rejected; retrying with %llds." = "Odrzucono rozdzielczość HR %llds; ponowna próba z %llds.";
 "Another HealthDataBridge sync is still running. Try again when it finishes." = "Inna synchronizacja HealthDataBridge jest wciąż w toku. Spróbuj ponownie, gdy się zakończy.";
-"Sync completed." = "Synchronizacja zakończona.";
-"Sync completed with issues." = "Synchronizacja zakończona z problemami.";
 "Sync completed" = "Synchronizacja zakończona";
 "Sync completed with issues" = "Synchronizacja zakończona z problemami";
 "stages=%lld, sleep: %@, HR=%lld, HR: %@, HRV=%lld, skipped HRV=%lld, HRV: %@, issues=%lld" = "fazy=%lld, sen: %@, HR=%lld, HR: %@, HRV=%lld, pominięte HRV=%lld, HRV: %@, problemy=%lld";
