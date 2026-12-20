@@ -1,5 +1,7 @@
 # HealthDataBridge
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-shpaq-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/shpaq)
+
 A free, open-source iOS app that fills gaps in Apple Health using data from your WHOOP account: sleep stages, heart rate, and optional recovery heart-rate variability (HRV/RMSSD).
 
 **Experimental community project. Not affiliated with, sponsored by, or endorsed by WHOOP or Apple.** WHOOP and Apple trademarks belong to their respective owners.
